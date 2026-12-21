@@ -1,0 +1,23 @@
+name: 構成変更・運用タスク
+description: 公開可能な構成改善を提案する
+title: "[TASK] "
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+      description: 実環境を特定する情報や秘密情報は含めないこと。
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 完了条件
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: 影響・復旧方針
+    validations:
+      required: true
