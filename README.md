@@ -62,9 +62,10 @@ gitleaks git --log-opts="--all" --redact .
 
 既存環境への適用は対象コンテキスト、差分、アクセス権限、復旧手順を確認してから個別に行う。
 
-## ライセンス
+## License
 
-未決定。公開前に所有者がライセンスを選定し、LICENSE を追加する。公開されていること自体は再利用許諾を意味しない。
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
 
 ## 参考
 
